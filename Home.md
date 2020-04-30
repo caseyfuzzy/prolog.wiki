@@ -1,1 +1,1 @@
-Welcome to the prolog wiki!
+Prologも必要になったのでwiki
